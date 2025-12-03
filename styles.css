@@ -1,0 +1,91 @@
+body{
+    background-color:#ffeef8;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.iphone-15-pro-max {
+    background-color: #fff;
+    width: 320px;
+    height: 600px;
+    border-radius: 40px;
+    border: 8px solid #ff007f;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ff007f;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;    
+}
+
+.tela-jogo {
+    background-color: #222;
+    flex: 1;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid gold;
+    border-radius: 15px;
+    overflow-y: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.item {
+    font-size: 2.5em;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    margin: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.2);;
+}
+
+.item-3{
+    order: -1;
+}
+
+.controles {
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.botao{
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.deposito {
+    background-color: #ddd; color: #333;
+
+}
+
+.apostar {
+    background-color: #00ff7f; 
+    color: #004422; 
+    flex-grow: 10;
+}
+
+footer {
+    text-align: center;
+    color: #aaa;
+    padding-bottom: 10px;
+}   
